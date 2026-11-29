@@ -1,7 +1,21 @@
 {
  "site": "https://geometricfamily.com",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "items": [
+  {
+   "date": "2026-11-29",
+   "type": "novel",
+   "lang": "ko",
+   "title": "연재소설 6화 — 이름이요? 아무도 아니에요",
+   "url": "https://cafe.naver.com/f-e/cafes/31820413/menus/5"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "blog",
+   "lang": "ko",
+   "title": "원정대 연재 6화 — 이름이요? 아무도 아니에요",
+   "url": "https://geometricfamily.com/blog/novel-06/"
+  },
   {
    "date": "2026-11-28",
    "type": "novel",

@@ -1,7 +1,21 @@
 {
  "site": "https://geometricfamily.com",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
+  {
+   "date": "2026-12-01",
+   "type": "novel",
+   "lang": "ko",
+   "title": "연재소설 8화 — 이 섬에서는 아무것도 드시지 마세요",
+   "url": "https://cafe.naver.com/f-e/cafes/31820413/menus/5"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "blog",
+   "lang": "ko",
+   "title": "원정대 연재 8화 — 이 섬에서는 아무것도 드시지 마세요",
+   "url": "https://geometricfamily.com/blog/novel-08/"
+  },
   {
    "date": "2026-11-30",
    "type": "novel",

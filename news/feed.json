@@ -1,7 +1,21 @@
 {
  "site": "https://geometricfamily.com",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "items": [
+  {
+   "date": "2026-12-02",
+   "type": "novel",
+   "lang": "ko",
+   "title": "연재소설 9화 — 난 길만 알려 줬을 뿐이에요",
+   "url": "https://cafe.naver.com/f-e/cafes/31820413/menus/5"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "blog",
+   "lang": "ko",
+   "title": "원정대 연재 9화 — 난 길만 알려 줬을 뿐이에요",
+   "url": "https://geometricfamily.com/blog/novel-09/"
+  },
   {
    "date": "2026-12-01",
    "type": "novel",

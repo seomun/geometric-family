@@ -1,7 +1,21 @@
 {
  "site": "https://geometricfamily.com",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": [
+  {
+   "date": "2026-12-03",
+   "type": "novel",
+   "lang": "ko",
+   "title": "연재소설 10화 — 더는 못 가요, 저 안에는",
+   "url": "https://cafe.naver.com/f-e/cafes/31820413/menus/5"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "blog",
+   "lang": "ko",
+   "title": "원정대 연재 10화 — 더는 못 가요, 저 안에는",
+   "url": "https://geometricfamily.com/blog/novel-10/"
+  },
   {
    "date": "2026-12-02",
    "type": "novel",

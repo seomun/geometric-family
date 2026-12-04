@@ -1,7 +1,21 @@
 {
  "site": "https://geometricfamily.com",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
+  {
+   "date": "2026-12-04",
+   "type": "novel",
+   "lang": "ko",
+   "title": "연재소설 11화 — 왔구나, 소라게들",
+   "url": "https://cafe.naver.com/f-e/cafes/31820413/menus/5"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "blog",
+   "lang": "ko",
+   "title": "원정대 연재 11화 — 왔구나, 소라게들",
+   "url": "https://geometricfamily.com/blog/novel-11/"
+  },
   {
    "date": "2026-12-03",
    "type": "novel",

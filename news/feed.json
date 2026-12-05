@@ -1,7 +1,21 @@
 {
  "site": "https://geometricfamily.com",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "items": [
+  {
+   "date": "2026-12-05",
+   "type": "novel",
+   "lang": "ko",
+   "title": "연재소설 12화 — 놓을게, 가져가",
+   "url": "https://cafe.naver.com/f-e/cafes/31820413/menus/5"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "blog",
+   "lang": "ko",
+   "title": "원정대 연재 12화 — 놓을게, 가져가",
+   "url": "https://geometricfamily.com/blog/novel-12/"
+  },
   {
    "date": "2026-12-04",
    "type": "novel",

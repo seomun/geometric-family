@@ -1,7 +1,21 @@
 {
  "site": "https://geometricfamily.com",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
+  {
+   "date": "2026-12-06",
+   "type": "novel",
+   "lang": "ko",
+   "title": "연재소설 13화 — 떡 하나 주면 안 잡아먹지",
+   "url": "https://cafe.naver.com/f-e/cafes/31820413/menus/5"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "blog",
+   "lang": "ko",
+   "title": "원정대 연재 13화 — 떡 하나 주면 안 잡아먹지",
+   "url": "https://geometricfamily.com/blog/novel-13/"
+  },
   {
    "date": "2026-12-05",
    "type": "novel",
